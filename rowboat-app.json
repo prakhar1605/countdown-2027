@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "name": "countdown-2027",
+  "version": "0.1.0",
+  "description": "A live countdown to 1 January 2027.",
+  "capabilities": []
+}
